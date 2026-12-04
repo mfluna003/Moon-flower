@@ -1,0 +1,60 @@
+<!--==========================================================-->
+<!--============= MARIA FERNANDA LUNA GARCIA ==================-->
+<!--===================== ENTREGABLE 4 =======================-->
+<!--==========================================================-->
+
+<!DOCTYPE html>
+<html lang="es">
+<head> 
+
+  <!--Meta datos-->
+  <meta charset="UTF-8">
+  <meta name="description" content="Este desarrollo web contiene un carro de compras para arreglos florales">
+  <meta name="author" content="MARIA LUNA">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!--Titulo de la página como aparece en el navegador-->
+  <title>Florería | Moon Flower</title> 
+
+  <!--Enlaces para las apps y tipografias-->
+
+  <!--Enlace a la hoja de estilo /CSS-->
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<!--=========================INICIO DEL BODY============================-->
+
+<body>
+
+  <!-- Encabezado / navegación principal -->
+  <header class="site-header" id="moonflower">
+
+    <a class="site-logo" href="#moonflower" aria-label="Ir al inicio">
+      Moon<span>Flower</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a class="main-nav__link" href="#moonflower">Inicio</a>
+      <a class="main-nav__link" href="#flores">Flores</a>
+      <a class="main-nav__link" href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- Botón del menú para pantallas pequeñas -->
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <span class="menu-toggle__line"></span>
+      <span class="menu-toggle__line"></span>
+    </button>
+
+  </header>
+
+  <!-- Menú desplegable móvil. En escritorio se utiliza la navegación superior. -->
+  <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
+    <a href="#moonflower">Inicio</a>
+    <a href="#flores">Flores</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+</body>
+
+</html>
