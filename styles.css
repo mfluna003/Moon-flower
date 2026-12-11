@@ -119,14 +119,79 @@ button {
   transition: color 250ms ease;
 }
 
-.main-nav__link:hover {
-  color: #81A8C5;
+.main-nav__link:hover,
+.main-nav__link:focus-visible{
+  color: #2e6b72;
 }
 
-.main-nav__link:focus-visible {
-  color: #ffffff;
+/* carrito de compras y favoritos*/
+
+.cart-trigger{
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 248, 225, 0.35);
+  background: var(--verde-salvia);
+  color: var(--crema);
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: transform 200ms ease, background-color 200ms ease;
 }
 
+
+.cart-trigger:hover {
+  transform: translateY(-1px);
+  background: #64b078;
+}
+
+
+.cart-trigger__count {
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--crema);
+  color: var(--cafe);
+  font-size: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-container {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.cart-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+}
+.favoritos {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color:rgb(9, 82, 103);
+  cursor: pointer;
+}
+.favoritos i {
+  line-height: 1;
+}
 
 /* Botón hamburguesa: se muestra solo en móvil. */
 .menu-toggle {
@@ -147,7 +212,7 @@ button {
 .menu-toggle__line {
   width: 16px;
   height: 1px;
-  background: #ffffff;
+  background: #7d9db8;
   transition: transform 200ms ease;
 }
 
@@ -183,7 +248,7 @@ button {
 
 
 .mobile-nav a {
-  color: #ffffff;
+  color: #1c436f;
   font-size: 11px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
