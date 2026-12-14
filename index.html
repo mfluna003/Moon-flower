@@ -22,7 +22,6 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
-
 </head>
 
 <!--=========================INICIO DEL BODY============================-->
@@ -43,24 +42,26 @@
     </nav>
 
 
- <!-- Boton para el carro de compras -->
+    <!-- Boton para el carro de compras -->
 
-<div class="carro-box">
+    <div class="carro-box">
 
-  <a class="cart-trigger" aria-label="Abrir carro de compras">
-    <i class="fa-solid fa-shopping-bag" aria-hidden="true"></i>
-    <span class="cart-trigger__count" id="cart-count">0</span>
+      <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+        <i class="fa-solid fa-shopping-bag" aria-hidden="true"></i>
+        <span class="cart-trigger__count" id="cart-count">0</span>
+      </button>
+
       <!-- Boton para los favoritos -->
 
-  <button class="favoritos" id="favoritos" type="button" aria-label="Lista de favoritos">
-    <i class="fa-solid fa-heart" aria-hidden="true"></i>
-  </button>
-  </a>
+      <button class="favoritos" id="favoritos" type="button" aria-label="Lista de favoritos">
+        <i class="fa-solid fa-heart" aria-hidden="true"></i>
+      </button>
+
+    </div>
 
 
-
-</div>
     <!-- Botón del menú para pantallas pequeñas -->
+
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
       <span class="menu-toggle__line"></span>
       <span class="menu-toggle__line"></span>
@@ -68,28 +69,29 @@
 
   </header>
 
+
   <!-- Menú desplegable móvil. En escritorio se utiliza la navegación superior. -->
+
   <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
     <a href="#moonflower">Inicio</a>
-    <a href="#ramos">Ramos</a>
+    <a href="#flores">Flores</a>
     <a href="#contacto">Contacto</a>
   </nav>
 
- <!-- SECCION PRINCIPAL -->
+
+  <!-- SECCION PRINCIPAL -->
 
 
+  <!---- HERO VA A SER UN CARRUSEL DE IMAGENES ---->
 
- <!---- HERO VA A SER UN CARRUSEL DE IMAGENES ---->
+  <main id="inicio-hero">
 
-<main id="inicio-hero">
+    <section id="ramos" class="carousel-section container">
 
- <section id="ramos" class="carousel-section container">
       <h2>Nuevos Ramos Para Ti</h2>
 
-
-
-
       <div class="carousel" id="carousel">
+
         <div class="carousel-track" id="carouselTrack">
          
          
@@ -97,7 +99,7 @@
           
           <div class="carousel-slide">
             <img src="img/ramo1.png" alt="Ramos Personalizados">
-            <p class="carousel-caption">            Ramos Personalizados           </p>
+            <p class="carousel-caption">Ramos Personalizados</p>
           </div>
 
           
@@ -105,120 +107,289 @@
 
           <div class="carousel-slide">
             <img src="img/ramo2.png" alt="Ramos Individuales">
-            <p class="carousel-caption">            Ramos Individuales         </p>
+            <p class="carousel-caption">Ramos Individuales</p>
           </div>
 
+          
           <!---- Imagen 3 - Carrusel -->
           
           <div class="carousel-slide">
             <img src="img/ramo3.png" alt="Ramos Hechos con Amor">
-            <p class="carousel-caption">         Ramos Hechos con Amor        </p>
+            <p class="carousel-caption">Ramos Hechos con Amor</p>
           </div>
 
+        </div>
 
 
-    
-
-
-        <button class="carousel-btn prev" id="carouselPrev" aria-label="Anterior">&#10094;</button>
-        <button class="carousel-btn next" id="carouselNext" aria-label="Siguiente">&#10095;</button>
+        <button class="carousel-btn prev" id="carouselPrev" type="button" aria-label="Anterior">&#10094;</button>
+        <button class="carousel-btn next" id="carouselNext" type="button" aria-label="Siguiente">&#10095;</button>
 
 
         <div class="carousel-dots" id="carouselDots"></div>
+
+      </div>
      
     </section>
 
-<!--SECCIÓN DE LOS PRODCUTOS-->
-<section id="flores" class="floresmoonflower">
-<div class="container">
+
+    <!--SECCIÓN DE LOS PRODCUTOS-->
+
+    <section id="flores" class="floresmoonflower">
+
+      <div class="container">
+
         <div class="section-floresmoonflower">
       
           <h2>Conoce nuestros productos</h2>
-          <p >Descubre nuestra colección de flores, donde cada ramo cuenta una historia.</p>
+          <p>Descubre nuestra colección de flores, donde cada ramo cuenta una historia.</p>
+
         </div>
 
-<!--CONTAINER DE LOS PRODUCTOS-->
 
-<div class="category-bar" role="tablist" aria-label="Categorías de productos">
-        <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
-          <i class="fa-solid fa-gift" aria-hidden="true"></i> Todos
+        <!--CONTAINER DE LOS PRODUCTOS-->
+
+        <div class="category-bar" role="tablist" aria-label="Categorías de productos">
+
+          <button class="category-pill" type="button" data-category="todos" role="tab" aria-selected="false">
+            <i class="fa-solid fa-gift" aria-hidden="true"></i> Todos
+          </button>
+
+          <button class="category-pill" type="button" data-category="Mini-Moon" role="tab" aria-selected="false">
+            <i class="fa-solid fa-heart" aria-hidden="true"></i> Mini Moon
+          </button>
+
+          <button class="category-pill" type="button" data-category="Classic-Moon" role="tab" aria-selected="false">
+            <i class="fa-solid fa-star" aria-hidden="true"></i> Classic Moon
+          </button>
+
+          <button class="category-pill" type="button" data-category="Premium-Moon" role="tab" aria-selected="false">
+            <i class="fa-solid fa-crown" aria-hidden="true"></i> Premium Moon
+          </button>
+
+        </div>
+
+
+        <!-- Aqui apareceran los ramos de las categorias -->
+
+        <div class="product-grid" id="moonflower-grid"></div>
+
+      </div>
+
+    </section>
+
+
+
+
+    <!--CARRITO DE COMPRAS-->
+
+
+    <!-- Fondo del carrito -->
+
+    <div class="cart-backdrop" id="cart-moonflower" hidden></div>
+
+
+    <!-- Panel lateral del carrito -->
+
+    <aside class="cart-drawer" id="cart-drawer" aria-hidden="true" aria-label="Carrito de compras">
+
+      <!-- Encabezado del carrito -->
+
+      <div class="cart-drawer__header">
+
+        <h2>Mi carrito</h2>
+
+        <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+          <i class="fa-solid fa-xmark"></i>
         </button>
-        <button class="category-pill" type="button" data-category="Mini Moon" role="tab" aria-selected="false">
-          <i class="fa-solid fa-heart" aria-hidden="true"></i> Mini Moon
-        </button>
-        <button class="category-pill" type="button" data-category="Classic Moon" role="tab" aria-selected="false">
-          <i class="fa-solid fa-star" aria-hidden="true"></i> Classic Moon
-        </button>
-        <button class="category-pill" type="button" data-category="Premium Moon" role="tab" aria-selected="false">
-          <i class="fa-solid fa-web-awesome" aria-hidden="true"></i> Premium Moon
-        </button>
+
       </div>
 
 
-</section>
+      <!-- Productos agregados al carrito -->
+
+      <div class="cart-items" id="cart-items">
+
+        <p class="cart-empty">
+          Tu carrito está vacío. Agrega tus ramos favoritos.
+        </p>
+
+      </div>
+
+
+      <!-- Total de la compra -->
+
+      <div class="cart-drawer__footer">
+
+        <div class="cart-summary">
+
+          <span>Total:</span>
+          <strong id="cart-total">$0 MXN</strong>
+
+        </div>
+
+
+        <!-- Boton para vaciar carrito -->
+
+        <button class="cart-clear" id="cart-clear" type="button">
+          <i class="fa-solid fa-trash"></i>
+          Vaciar carrito
+        </button>
+
+
+        <!-- Boton para finalizar compra -->
+
+        <button class="cart-checkout" id="cart-checkout" type="button">
+          Finalizar compra
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+      </div>
+
+    </aside>
 
 
 
 
-<!--CARRITO DE COMPRAS-->
+    <!-- LISTA DE FAVORITOS -->
 
 
-<!--PROMOCIONES-->
+    <div class="cart-backdrop" id="favorites-backdrop" hidden></div>
 
 
-<!--FOTO DE COMO INICAMOS Y COMO VAMOS-->
+    <aside class="cart-drawer" id="favorites-drawer" aria-hidden="true" aria-label="Lista de favoritos">
+
+      <!-- Encabezado de favoritos -->
+
+      <div class="cart-drawer__header">
+
+        <h2>Mis favoritos</h2>
+
+        <button class="cart-close" id="favorites-close" type="button" aria-label="Cerrar favoritos">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+      </div>
 
 
-</main>
+      <!-- Productos favoritos -->
+
+      <div class="cart-items" id="favorites-items">
+
+        <p class="cart-empty">
+          Todavía no tienes ramos favoritos.
+        </p>
+
+      </div>
+
+    </aside>
 
 
-<!-----  SECCION DEL FOOTER ----->
-<footer class="footer-moon-flower" id="contacto">
-<!---- logo para el footer -->
- <div class="container footer-grid">
-    <!-- Logo -->
-    <div class="footer-logo">
-      <img src="img/logo.png" alt="Logo Moon Footer" width="50" height="50"/>
-    </div>
+
+
+    <!--PROMOCIONES-->
+
+
+
+
+    <!--FOTO DE COMO INICAMOS Y COMO VAMOS-->
+
+
+
+  </main>
+
+
+  <!-----  SECCION DEL FOOTER ----->
+
+  <footer class="footer-moon-flower" id="contacto">
+
+
+    <!---- logo para el footer -->
+
+    <div class="container footer-grid">
+
+      <!-- Logo -->
+
+      <div class="footer-logo">
+        <img src="img/logo.png" alt="Logo Moon Footer" width="50" height="50"/>
+      </div>
 
   
-     <!-- Enlaces -->
-    <div class="footer-links">
-    <div class="footer-col">
-        <h4>LA MEJOR SELECCION DE FLORES PARA TI</h4>
-        <ul>
-          <li><a href="a">Catalogo</a></li><!---- pensiente enlazarlo-->
-          <li><a href= "https://maps.app.goo.gl/kqLAexeSzCskM9pGA" target="_blank" rel="noopener noreferrer" > Sucursal Valle Dorado </a> </li>
-        </ul>
+      <!-- Enlaces -->
+
+      <div class="footer-links">
+
+        <div class="footer-col">
+
+          <h4>LA MEJOR SELECCION DE FLORES PARA TI</h4>
+
+          <ul>
+
+            <li><a href="#flores">Catalogo</a></li>
+
+            <li>
+              <a href="https://maps.app.goo.gl/kqLAexeSzCskM9pGA" target="_blank" rel="noopener noreferrer">
+                Sucursal Valle Dorado
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
       </div>
+
     </div>
-  </div>
 
 
-<!-- Redes sociales -->
-  <div class="footer-social">
-    <div class="container social-icons">
-      <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-      <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-      <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-      <a href="https://www.linkedin.com/in/yuritsa-paez-a85920121/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-      <a href="https://x.com/?lang=es" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+    <!-- Redes sociales -->
+
+    <div class="footer-social">
+
+      <div class="container social-icons">
+
+        <a href="https://www.facebook.com/" aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="https://www.instagram.com/" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://www.youtube.com/" aria-label="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/yuritsa-paez-a85920121/" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://x.com/?lang=es" aria-label="X (Twitter)">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
      
-    </div>
-  </div>
+      </div>
 
-  <!--- Copyright --->
-   <div class="footer-bottom">
-      <div class="container">&copy; <span id="anio"></span>Moon Flower</div>
     </div>
 
 
+    <!--- Copyright --->
 
-</footer>
+    <div class="footer-bottom">
 
-<!--- Enlaces -->
-<script src="https://kit.fontawesome.com/a2b5e6b6a7.js" crossorigin="anonymous"></script>
-<script src="js/script.js"></script>
+      <div class="container">
+        &copy; <span id="anio"></span> Moon Flower
+      </div>
+
+    </div>
+
+
+  </footer>
+
+
+  <!--- Enlaces -->
+
+  <script src="js/script.js"></script>
+
 </body>
 
 </html>
