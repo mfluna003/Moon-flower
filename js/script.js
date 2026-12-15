@@ -166,7 +166,7 @@ const MiniMoon = [
         id: 2,
         nombre: "Mini Pink",
         categoria: "Mini-Moon",
-        image: "img/minipink.jpg",
+        image: "img/minipink.png",
         etiqueta: "15% de descuento",
         descripcion: "Rosas en tonos pastel para un detalle lleno de ternura.",
         precio: 180
@@ -206,7 +206,7 @@ const MiniMoon = [
         id: 6,
         nombre: "Mini Lavender",
         categoria: "Mini-Moon",
-        image: "img/minilavender.png",
+        image: "img/minilavander.png",
         etiqueta: "Un toque de magia",
         descripcion: "Flores en tonos lilas para un detalle romántico.",
         precio: 175
@@ -288,7 +288,65 @@ const ClassicMoon = [
 
 const PremiumMoon = [
 
-    // Aqui se agregaran los productos Premium Moon
+    {
+        id: 13,
+        nombre: "Royal Blue",
+        categoria: "Premium-Moon",
+        image: "img/royalblue.png",
+        etiqueta: "Elegancia exclusiva",
+        descripcion: "Un lujoso arreglo de hortensias azules, rosas blancas, orquídeas y eucalipto, con una envoltura elegante y detalles dorados.",
+        precio: 1250
+    },
+
+    {
+        id: 14,
+        nombre: "Pink Paradise",
+        categoria: "Premium-Moon",
+        image: "img/pinkparadise.png",
+        etiqueta: "Un sueño en rosa",
+        descripcion: "Un espectacular ramo de peonías, rosas rosadas, tulipanes y delicadas flores blancas, diseñado para momentos inolvidables.",
+        precio: 1450
+    },
+
+    {
+        id: 15,
+        nombre: "Golden Bloom",
+        categoria: "Premium-Moon",
+        image: "img/goldenbloom.png",
+        etiqueta: "Brilla como el sol",
+        descripcion: "Una abundante combinación de girasoles, rosas amarillas, lirios blancos y follaje natural, acompañada de una elegante envoltura con detalles dorados.",
+        precio: 1150
+    },
+
+    {
+        id: 16,
+        nombre: "Eternal Love",
+        categoria: "Premium-Moon",
+        image: "img/eternallove.png",
+        etiqueta: "Un amor para siempre",
+        descripcion: "Un impresionante ramo de 50 rosas rojas, delicadas flores blancas y eucalipto, con una sofisticada envoltura negra y un lazo de satín.",
+        precio: 1850
+    },
+
+    {
+        id: 17,
+        nombre: "White Luxury",
+        categoria: "Premium-Moon",
+        image: "img/whiteluxury.png",
+        etiqueta: "La esencia del lujo",
+        descripcion: "Un exclusivo arreglo de orquídeas blancas, lirios, rosas y hortensias, que refleja pureza, sofisticación y elegancia.",
+        precio: 1650
+    },
+
+    {
+        id: 18,
+        nombre: "Lavender Royal",
+        categoria: "Premium-Moon",
+        image: "img/lavenderroyal.png",
+        etiqueta: "Magia en cada pétalo",
+        descripcion: "Un majestuoso ramo de rosas lilas, hortensias violetas, lavanda y orquídeas, acompañado de una delicada envoltura y un lazo de satín.",
+        precio: 1390
+    },
 
 ];
 
@@ -413,7 +471,7 @@ function renderizarProductos(categoria) {
 
       // Imagen personalizada de mi carpeta
 
-      const rutaImagen = producto.image || "img/todos.jpg";
+      const rutaImagen = producto.image || "img/todos.png";
 
 
       // Revisar si el producto esta en favoritos
@@ -618,7 +676,7 @@ function agregarAlCarrito(idProducto) {
     carrito.push({
 
       ...producto,
-      image: producto.image || "img/todos.jpg",
+      image: producto.image || "img/todos.png",
       cantidad: 1
 
     });
